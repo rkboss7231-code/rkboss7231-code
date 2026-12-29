@@ -10,7 +10,6 @@
 ### 🚀 About Me
 
 - 🎓 2nd-year **BTech CSE (AI/ML)** student
-- 🎯 Goal: **₹10 LPA placement by final year** as an AI/GenAI Engineer
 - 🔭 Built and deployed **Eventify** and **GymPro** — both live on the internet
 - 🌱 Learning **Machine Learning, Deep Learning & Generative AI**
 - 💡 I believe in live projects over certificates
